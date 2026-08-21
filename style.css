@@ -1,0 +1,247 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {/* Apply a background image to the entire page */
+  body {
+    background: url("Bj.jpeg") no-repeat center center fixed;
+    background-size: cover;
+    color: #222; /* Adjust text color for readability */
+    line-height: 1.7;
+    margin: 0;
+    min-height: 100vh;
+  }
+  background: linear-gradient(to bottom, #e0f7fa, #ffffff);
+  color: #222;
+  line-height: 1.7;
+  margin: 0;
+  min-height: 100vh;
+}
+
+/* ===========================
+ HEADER
+=========================== */
+header {
+  background: linear-gradient(135deg,light violet, violet);
+  color: black;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+header h1 {
+  font-size: 45px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 20px;
+  font-style: normal;
+}
+
+/* ===========================
+ NAVIGATION
+=========================== */
+nav {
+  background: violet;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+nav ul li {
+  margin: 0;
+}
+
+nav ul li a {
+  display: block;
+  padding: 15px 20px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  background: violet;
+  color: #fff;
+}
+
+/* ===========================
+ HERO SECTION
+=========================== */
+.hero {
+  height: 80vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url(Bj.jpeg) no-repeat center center;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+}
+
+.hero h2 {
+  font-size: 50px;
+}
+
+.hero p {
+  margin-top: 20px;
+  font-size: 22px;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 15px 30px;
+  background: violet;
+  color: white;
+  text-decoration: none;
+  border-radius: 40px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.button:hover {
+  background: #00796b;
+  color: white;
+}
+
+/* ===========================
+ CONTAINERS
+=========================== */
+.container {
+  width: 90%;
+  margin: auto;
+  padding: 40px 0;
+}
+
+.card {
+  background: ;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  margin-bottom: 25px;
+}
+
+.card h2 {
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.card ul {
+  margin-left: 20px;
+}
+
+/* ===========================
+ QUIZ
+=========================== */
+.quiz {
+  background: #f9f9f9;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.quiz h2 {
+  font-size: 28px;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.question h3 {
+  font-size: 20px;
+  color: #555;
+}
+
+input[type="radio"] {
+  margin-right: 10px;
+}
+
+input[type="text"] {
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  padding: 10px;
+  width: 100%;
+}
+
+/* ===========================
+ BUTTONS
+=========================== */
+.btn {
+  background: violet;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: violet;
+  color: #fff;
+}
+
+/* ===========================
+ FOOTER
+=========================== */
+footer {
+  background: violet;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  font-size: 14px;
+}
+
+/* ===========================
+ ANIMATION
+=========================== */
+.card {
+  animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===========================
+ RESPONSIVE
+=========================== */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 32px;
+  }
+
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .quiz {
+    padding: 20px;
+  }
+}

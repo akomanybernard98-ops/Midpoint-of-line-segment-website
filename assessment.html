@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assessment | Midpoint of a Line Segment</title>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    function markQuiz() {
+      let score = 0;
+
+      // Multiple Choice
+      if (document.getElementById("q1b").checked) {
+        score++;
+      }
+
+      // True or False
+      if (document.getElementById("q2true").checked) {
+        score++;
+      }
+
+      // Multiple Choice
+      if (document.getElementById("q3c").checked) {
+        score++;
+      }
+
+      // Short Answer
+      let answer = document.getElementById("short").value.toLowerCase().trim();
+      if (answer == "(5,7)" || answer == "5,7") {
+        score++;
+      }
+
+      // Feedback
+      document.getElementById("score").innerHTML = "Your Score: " + score + " / 4";
+
+      if (score == 4) {
+        document.getElementById("remark").innerHTML = "🏆 Excellent! You have mastered the midpoint concept.";
+      } else if (score >= 3) {
+        document.getElementById("remark").innerHTML = "👏 Very Good! Keep practising.";
+      } else if (score >= 2) {
+        document.getElementById("remark").innerHTML = "🙂 Good effort. Revise the lesson and try again.";
+      } else {
+        document.getElementById("remark").innerHTML = "📚 Please revisit the lesson before trying again.";
+      }
+    }
+  </script>
+</head>
+
+<body>
+
+  <header>
+    <h1><marquee>Assessment</marquee></h1>
+    <p>Coordinate Geometry - Midpoint of a Line Segment</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="lesson.html">Lesson Content</a></li>
+      <li><a href="interactive.html">Interactive Learning</a></li>
+      <li><a href="practice.html">Practice</a></li>
+      <li><a href="assessment.html">Assessment</a></li>
+      <li><a href="references.html">References</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+
+    <div class="quiz">
+      <h2>End of Lesson Quiz</h2>
+
+      <div class="question">
+        <h3>1. Which formula is used to calculate the midpoint?</h3>
+        <input type="radio" id="q1a" name="q1" aria-label="Option A: (x₁+x₂, y₁+y₂)"> (x₁+x₂, y₁+y₂)<br><br>
+        <input type="radio" id="q1b" name="q1" aria-label="Option B: ((x₁+x₂)/2, (y₁+y₂)/2)"> ((x₁+x₂)/2, (y₁+y₂)/2)<br><br>
+        <input type="radio" id="q1c" name="q1" aria-label="Option C: (x₂−x₁, y₂−y₁)"> (x₂−x₁, y₂−y₁)
+      </div>
+
+      <hr>
+
+      <div class="question">
+        <h3>2. True or False</h3>
+        <p>The midpoint divides a line segment into two equal parts.</p>
+        <input type="radio" id="q2true" name="q2" aria-label="True"> True<br><br>
+        <input type="radio" id="q2false" name="q2" aria-label="False"> False
+      </div>
+
+      <hr>
+
+      <div class="question">
+        <h3>3. Find the midpoint of (4,2) and (8,10).</h3>
+        <input type="radio" id="q3a" name="q3" aria-label="Option A: (5,5)">(5,5)<br><br>
+        <input type="radio" id="q3b" name="q3" aria-label="Option B: (8,6)">(8,6)<br><br>
+        <input type="radio" id="q3c" name="q3" aria-label="Option C: (6,6)">(6,6)
+      </div>
+
+      <hr>
+
+      <div class="question">
+        <h3>4. Short Answer</h3>
+        <p>Find the midpoint of (2,4) and (8,10).</p>
+        <input type="text" id="short" placeholder="Type your answer here">
+      </div>
+
+      <br>
+
+      <button class="btn" onclick="markQuiz()">Submit Quiz</button>
+
+      <h2 id="score"></h2>
+      <h3 id="remark"></h3>
+    </div>
+
+    <div class="card">
+      <h2>Reflection</h2>
+      <p>✔ What did you learn today?</p>
+      <p>✔ Which question was the most difficult?</p>
+      <p>✔ How will you improve your understanding of midpoint calculations?</p>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>Assessment | Coordinate Geometry Website © 2026</p>
+  </footer>
+
+</body>
+
+</html>
